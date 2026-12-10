@@ -1,0 +1,55 @@
+MANUS HANDOFF — ROOPA CHILLOUT FESTIVAL 2026 (UPDATED ASSET EDITION)
+
+Repository: https://github.com/SmartVibe-DevLesotho/-ROOPA-CHILLOUT-FESTIVAL
+Branch: main
+Deployment: Render Static Site
+
+The attached ZIP is the complete updated website source. The existing GitHub repository does NOT yet contain the completed 2026 website. Establish the supplied project in that existing repository; do not assume the 2026 source is already there.
+
+NEW ORGANISER-SUPPLIED ASSETS AND THEIR MEANING
+1. assets/upcoming-2026-flyer.jpg is the latest official flyer for the upcoming 26 December 2026 festival. Use it as the current 2026 event artwork, including social preview and poster section. The flyer features DJ Mimi, ticket M30, Green & White theme, cooler box free, hosts Mathaby Wa Mochini and Tumi Wa Lipotso, and MC Moden.
+2. assets/last-year-event-1.jpg through assets/last-year-event-5.jpg are photographs from last year's festival. Display them in a clearly labelled previous-event photo gallery. Do not describe them as 2026 event photos.
+3. assets/festival-founder-manager.jpg is the portrait of the Roopa Chillout Festival founder and event manager. Display it in the dedicated Founder & Event Manager profile section. The organiser has not supplied the person's name; do not invent or infer a name.
+4. Preserve the existing official logo and ticket artwork. Do not redraw or replace official supplied images.
+
+EVENT DETAILS
+- Roopa Chillout Festival 2026
+- Date: 26 December 2026
+- Starts approximately 10:00 AM (Lesotho time, Africa/Maseru)
+- Continues into 27 December 2026; exact closing time is not supplied
+- Location: Roopa, Makhunoane, Butha-Buthe, Lesotho
+- Ticket: M30
+- Theme: Green & White
+- Cooler box free
+- Presented by Wa Mochini Ent. & #TeamHair
+- WhatsApp: +266 5997 2943 (https://wa.me/26659972943)
+- Email: thabisomalitse20@gmail.com
+- Facebook: https://www.facebook.com/profile.php?id=61585984380162
+
+LATEST FLYER LINEUP DETAILS
+- Featured performer: DJ Mimi
+- Hosts: Mathaby Wa Mochini and Tumi Wa Lipotso
+- MC: Moden
+The site also contains previously announced artist names from earlier organiser information. Preserve those names unless the organiser explicitly instructs otherwise; make it clear that DJ Mimi is featured on the latest flyer.
+
+MAP
+Use a free Google Maps embed and link for Butha-Buthe, Lesotho. This is an area reference, not a confirmed exact Roopa venue pin. Do not invent coordinates or claim the map pin identifies the precise venue. No paid API key.
+
+GITHUB AND DEPLOYMENT TASKS
+1. Inspect the existing repository and current main branch.
+2. Extract the ZIP contents into the repository root, not into an extra nested folder. Ensure index.html, styles.css, script.js, render.yaml, privacy.html, 404.html, festival.ics, robots.txt, README.md, MANUS-DEPLOY-PROMPT.txt and assets/ are at the root.
+3. Upload all source files and assets; do not upload only the ZIP. Commit and push to main. Do not create another repository unless this one is unusable; ask first if so.
+4. Connect the existing repository to a Render Static Site. Use the included render.yaml where appropriate. No build command; publish directory `.`. Inspect for an existing service first and avoid duplicates. No backend, database, paid add-ons or unnecessary services.
+5. Deploy and verify the live site, all assets, CSS, JS, privacy page, 404 page, calendar download, responsive layout, mobile menu, countdown, photo lightbox, sharing, WhatsApp, Facebook, email and Google Maps links.
+6. Confirm the new flyer, previous-year gallery and founder/event-manager portrait are all visible and correctly labelled.
+7. Keep the developer credit linked to https://smartvibe-digital-innovations-v2.onrender.com.
+8. After obtaining the actual Render URL, add the correct canonical URL, Open Graph URL, sitemap.xml and absolute Sitemap reference in robots.txt, then redeploy. Do not invent a deployment URL.
+
+IMPORTANT CONTENT RULES
+- Do not invent the founder's name, exact venue pin, exact closing time, payment details, parking rules, age restrictions, ticket availability or other unconfirmed event policies.
+- This is an informational website with WhatsApp ticket enquiries only. Do not add payment checkout, QR validation or ticket issuing.
+- Preserve official image files and branding.
+- Keep the design professional, responsive and accessible.
+
+FINAL HANDOVER
+Return the GitHub repository link, commit hash/commit URL, Render service name and live URL, deployment status, and actual test results. Do not claim success until GitHub and Render confirm it.

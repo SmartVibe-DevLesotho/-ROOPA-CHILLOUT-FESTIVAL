@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Roopa Chillout Festival//2026//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:roopa-chillout-festival-20261226@roopa
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Africa/Maseru:20261226T100000
+SUMMARY:Roopa Chillout Festival 2026
+LOCATION:Roopa, Makhunoane, Butha-Buthe, Lesotho
+DESCRIPTION:Starts approximately 10:00 AM on 26 December 2026 and continues into 27 December. Exact closing time not specified. Green and White theme. M30 ticket. Cooler box free. Contact organisers: WhatsApp +266 5997 2943.
+END:VEVENT
+END:VCALENDAR
