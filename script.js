@@ -108,3 +108,45 @@ if (lightbox && lightboxImage && lightboxCaption && closeLightbox) {
   });
   lightbox.addEventListener('close', () => { lightboxImage.src = ''; });
 }
+
+// Ticket booking requests are prepared in-browser and sent only when the visitor continues to WhatsApp.
+const bookingForm = document.getElementById('ticket-booking-form');
+const ticketType = document.getElementById('ticket-type');
+const ticketQuantity = document.getElementById('ticket-quantity');
+const bookingSummary = document.getElementById('booking-summary');
+function updateBookingSummary() {
+  if (!ticketType || !ticketQuantity || !bookingSummary) return;
+  const quantity = Number.parseInt(ticketQuantity.value, 10);
+  if (!Number.isInteger(quantity) || quantity < 1) {
+    bookingSummary.innerHTML = 'Estimated total <strong>—</strong><small>Enter a quantity of at least one ticket.</small>';
+    return;
+  }
+  if (ticketType.value === 'vip') {
+    bookingSummary.innerHTML = 'VIP total <strong>Ask organiser</strong><small>VIP pricing and inclusions are not yet confirmed.</small>';
+  } else {
+    bookingSummary.innerHTML = `Estimated total <strong>M${quantity * 30}</strong><small>${quantity} General Admission ticket${quantity === 1 ? '' : 's'} · M30 each</small>`;
+  }
+}
+if (bookingForm && ticketType && ticketQuantity) {
+  ticketType.addEventListener('change', updateBookingSummary);
+  ticketQuantity.addEventListener('input', updateBookingSummary);
+  bookingForm.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!bookingForm.reportValidity()) return;
+    const quantity = Number.parseInt(ticketQuantity.value, 10);
+    const isVip = ticketType.value === 'vip';
+    const selected = isVip ? 'VIP booking enquiry' : 'General Admission';
+    const priceLine = isVip
+      ? 'Please share the current VIP price, inclusions and availability.'
+      : `Estimated amount based on the poster: M${quantity * 30} (M30 per ticket).`;
+    const message = [
+      'Hello, I would like to request tickets for Roopa Chillout Festival 2026.',
+      `Ticket option: ${selected}.`,
+      `Quantity: ${quantity}.`,
+      priceLine,
+      'Please confirm availability and the official purchase arrangements. I understand this request is not a confirmed booking.'
+    ].join('\n');
+    window.location.href = `https://wa.me/26659972943?text=${encodeURIComponent(message)}`;
+  });
+  updateBookingSummary();
+}

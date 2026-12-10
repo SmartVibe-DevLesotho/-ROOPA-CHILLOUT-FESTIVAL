@@ -187,10 +187,22 @@
         </div>
       </div>
       <div class="ticket-help">
-        <div><strong>Planning to attend?</strong><span>Ask the organisers directly about ticket availability and purchase arrangements. No online payment is collected on this website.</span></div>
-        <a class="ticket-status" href="https://wa.me/26659972943?text=Hello%2C%20I%27m%20interested%20in%20Roopa%20Chillout%20Festival%202026%20tickets.%20Please%20share%20the%20official%20purchase%20details.">ENQUIRE ABOUT TICKETS ↗</a>
+        <div class="booking-intro"><strong>Choose your ticket</strong><span>Send a booking request directly to the organisers on WhatsApp. They will confirm availability and official purchase arrangements.</span></div>
+        <form class="booking-form" id="ticket-booking-form">
+          <label for="ticket-type">Ticket type
+            <select id="ticket-type" name="ticket-type">
+              <option value="general">General Admission · M30 each</option>
+              <option value="vip">VIP · ask for pricing and details</option>
+            </select>
+          </label>
+          <label for="ticket-quantity">Quantity
+            <input id="ticket-quantity" name="quantity" type="number" min="1" step="1" value="1" inputmode="numeric" required>
+          </label>
+          <div class="booking-summary" id="booking-summary" aria-live="polite">Estimated total <strong>M30</strong><small>General Admission · M30 per ticket</small></div>
+          <button class="booking-submit" type="submit">Continue on WhatsApp <span aria-hidden="true">↗</span></button>
+        </form>
       </div>
-      <p class="ticket-disclaimer">This website currently displays the M30 ticket price from the supplied official poster. Direct online checkout, payment collection and QR ticket validation are not enabled. No unofficial payment details are requested here.</p>
+      <p class="ticket-disclaimer">General Admission is listed at M30 per ticket on the official poster. VIP pricing and inclusions have not been confirmed; ask the organisers. This form sends a request through WhatsApp only—no online payment is collected, and a request does not guarantee ticket availability.</p>
     </section>
 
     <section class="updates section" id="updates">

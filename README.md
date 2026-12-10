@@ -25,7 +25,8 @@ A complete, mobile-first static event website built with the official event artw
 - Live countdown to the event date (Lesotho UTC+02:00)
 - Confirmed artist lineup, hosts and MC
 - Click-to-enlarge venue gallery with keyboard support
-- Ticket enquiry links to WhatsApp with a prefilled message
+- Interactive General Admission quantity estimate at M30 per ticket and WhatsApp booking request
+- VIP booking enquiry option; price and inclusions are explicitly left for organiser confirmation
 - Calendar download (`festival.ics`)
 - Native share action with clipboard fallback
 - Festival location search link (area search, not a verified exact venue pin)
@@ -47,7 +48,7 @@ For Render Static Site:
 - The included `render.yaml` is a static-site Blueprint configuration.
 
 ## Important product boundaries
-This version is an informational and enquiry website. It does not process online payments, sell/issue digital tickets, collect visitor submissions, store personal information or validate QR tickets. Ticket availability and purchase instructions must be confirmed by the organisers. The free Google Maps embed and link show Butha-Buthe, Lesotho as an area reference, not a verified exact Roopa venue pin. The organiser has supplied an approximate 10:00 AM start on 26 December, continuing into 27 December; no exact closing time has been supplied. Age restrictions, parking and entry rules have not been invented.
+This version is an informational and WhatsApp booking-request website. It does not process online payments, issue digital tickets, receive or store booking submissions, or validate QR tickets. Ticket availability and official purchase arrangements must be confirmed by the organisers; VIP price and inclusions are not supplied. The booking form prepares a message in the visitor's browser and only sends it to WhatsApp if the visitor chooses to continue. The free Google Maps embed and link show Butha-Buthe, Lesotho as an area reference, not a verified exact Roopa venue pin. The organiser has supplied an approximate 10:00 AM start on 26 December, continuing into 27 December; no exact closing time has been supplied. Age restrictions, parking and entry rules have not been invented.
 
 ## Before publishing
 1. Preserve the supplied official image files in `assets/` without replacing them with stock images.
