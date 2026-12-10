@@ -57,10 +57,11 @@ This version is an informational and enquiry website. It does not process online
 5. After the final Render URL is assigned, add its absolute URL to `sitemap.xml` and the `Sitemap:` directive in `robots.txt`, then redeploy.
 
 
-## Latest organiser-supplied 2026 assets
+## Current official poster and organiser-supplied assets
 
-- `assets/upcoming-2026-flyer.jpg`: latest official flyer for the upcoming 2026 festival.
+- `assets/latest-official-poster.jpg`: current official 2026 poster, shown at the top of the homepage with the countdown directly beneath it and used for social previews.
+- `assets/upcoming-2026-flyer.jpg`: earlier supplied 2026 artwork retained in the repository.
 - `assets/last-year-event-1.jpg` to `assets/last-year-event-5.jpg`: photographs from the previous year's event, displayed as a clearly labelled gallery.
 - `assets/festival-founder-manager.jpg`: portrait supplied for the Festival Founder & Event Manager section. The person's name was not supplied, so the website does not invent one.
 
-The latest flyer features DJ Mimi, hosts Mathaby Wa Mochini and Tumi Wa Lipotso, and MC Moden. The existing previously announced artists are retained as earlier lineup announcements.
+The current official poster lists Mike Webb, P Filp, Ivy, Rayvolt, Kaybisto, De-Soul, DJ Kayrah and Major DJ. Hosts are Mathaby Wa Mochini and Tumi Wa Lipotso; MC: Moden.

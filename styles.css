@@ -107,3 +107,138 @@
 .lineup-note{margin:1.2rem 0 0;color:#d1e0d5;font-size:.8rem;line-height:1.6}
 @media(max-width:900px){.history-gallery{grid-template-columns:repeat(2,1fr)}.founder-grid{grid-template-columns:1fr}.founder-portrait{max-width:360px}.founder-copy{text-align:center}.founder-copy>p:not(.overline){margin-left:auto;margin-right:auto}}
 @media(max-width:600px){.history-gallery{grid-template-columns:1fr 1fr;gap:9px}.history-gallery figure{height:180px}.history-gallery figcaption{font-size:8px;padding:8px}.founder-portrait{max-width:290px}}
+
+
+/* Premium festival refresh — official poster leads, countdown follows immediately */
+:root{--pine:#073c2b;--forest:#0b563c;--leaf:#b8dc91;--cream:#f7f7f1;--ink:#17372d;--muted:#64756b;--copper:#c98a57;--line:#e3e8de;--white:#fff;--shadow:0 24px 70px rgba(13,49,35,.14)}
+html{scroll-padding-top:94px}
+body{background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.site-header{height:82px;padding:10px clamp(20px,6vw,92px);position:sticky;top:0;background:rgba(255,255,252,.94);backdrop-filter:blur(18px);border-bottom:1px solid rgba(7,60,43,.08);box-shadow:0 6px 28px rgba(13,49,35,.04)}
+.brand img{width:142px;height:62px}
+.nav{gap:clamp(15px,2.3vw,32px);font-size:10px;letter-spacing:.12em;color:#385548}
+.nav a{transition:color .2s ease,opacity .2s ease}
+.nav a:hover{color:var(--forest);opacity:1}
+.nav .nav-cta{padding:12px 17px;background:var(--forest);border-radius:999px;color:white;box-shadow:0 5px 15px rgba(11,86,60,.16)}
+.menu-toggle{border-radius:12px;padding:6px 10px}
+.opening{padding:clamp(28px,5vw,62px) 22px 72px;background:radial-gradient(ellipse at 50% 0%,#e7f0dc 0,rgba(247,247,241,0) 56%),var(--cream)}
+.opening-inner{width:min(100%,900px);margin:0 auto}
+.poster-kicker{display:flex;justify-content:center;align-items:center;gap:10px;margin:0 0 18px;color:#566e5e;font-size:10px;font-weight:900;letter-spacing:.2em;text-align:center}
+.poster-kicker span{width:7px;height:7px;border-radius:50%;background:var(--copper);box-shadow:0 0 0 4px rgba(201,138,87,.14)}
+.official-poster-frame{position:relative;width:min(100%,760px);margin:0 auto;border:8px solid rgba(255,255,255,.92);border-radius:18px;background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.official-poster-frame img{display:block;width:100%;height:auto;max-height:min(78vh,780px);object-fit:contain;background:#eef3e9}
+.poster-open{position:absolute;right:16px;bottom:16px;display:inline-flex;align-items:center;gap:12px;padding:11px 15px;border:1px solid rgba(255,255,255,.42);border-radius:999px;background:rgba(5,44,31,.84);backdrop-filter:blur(10px);color:#fff;font-size:9px;font-weight:900;letter-spacing:.13em;transition:transform .2s ease,background .2s ease}
+.poster-open:hover{transform:translateY(-2px);background:var(--forest)}
+.countdown-panel{display:flex;align-items:center;justify-content:space-between;gap:28px;width:min(100%,760px);margin:18px auto 0;padding:24px clamp(20px,4vw,42px);border-radius:16px;background:linear-gradient(112deg,#073c2b,#0d6042);color:#fff;box-shadow:0 18px 44px rgba(7,60,43,.17)}
+.countdown-heading{min-width:205px}
+.countdown-heading .overline{margin:0 0 4px;color:#c8dfa9;font-size:9px;letter-spacing:.18em}
+.countdown-heading h1{margin:0;font:700 clamp(27px,3vw,40px)/1.04 "Playfair Display",serif;letter-spacing:-.04em;color:#fff}
+.countdown-heading h1 em{color:#c5e59e}
+.countdown-heading>p:last-child{margin:8px 0 0;color:#e0eadf;font-size:9px;font-weight:800;letter-spacing:.12em}
+.countdown-heading>p:last-child span{color:#d6b287;padding:0 4px}
+.countdown{display:flex;gap:clamp(10px,2vw,22px);margin:0;justify-content:center}
+.countdown div{min-width:44px;gap:1px;text-align:center}
+.countdown strong{color:#fff;font-size:clamp(24px,3vw,36px);font-weight:700;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.countdown span{color:#c8dfa9;font-size:8px;letter-spacing:.14em}
+.countdown-cta{display:inline-flex;align-items:center;gap:10px;padding:12px 15px;border:1px solid rgba(224,237,217,.36);border-radius:999px;color:#fff;white-space:nowrap;font-size:9px;font-weight:900;letter-spacing:.1em;transition:background .2s ease,border-color .2s ease}
+.countdown-cta:hover{background:#ffffff18;border-color:#c8dfa9}
+.section{padding:clamp(70px,8vw,116px) clamp(22px,9vw,140px)}
+.section-label{margin-bottom:42px;color:#63776c;font-size:9px;letter-spacing:.2em}
+.section-label span{color:var(--copper)}
+.overline{color:var(--copper);font-size:9px;letter-spacing:.19em}
+.intro h2,.lineup h2,.venue h2,.ticket-copy h2,.poster-copy h2{font-size:clamp(45px,6vw,76px);letter-spacing:-.055em}
+.intro h2,.venue h2{color:var(--pine)}
+.intro h2 em,.venue h2 em,.contact-heading h2 em{color:var(--copper)}
+.intro-copy,.venue-head>p,.updates-heading>p,.contact-heading>p{font-size:15px;line-height:1.85;color:var(--muted)}
+.theme-note{border-color:var(--line)}
+.feature-photo{height:clamp(280px,42vw,500px);margin-top:56px;border-radius:15px;box-shadow:0 16px 48px rgba(13,49,35,.11)}
+.photo-caption{background:rgba(7,60,43,.9);padding:14px 18px;border-top-right-radius:10px;font-size:9px;letter-spacing:.16em}
+.history-gallery-block{margin-top:clamp(3rem,6vw,5.5rem)}
+.history-gallery-block h3{font-size:clamp(35px,4vw,52px);color:var(--pine)}
+.history-gallery-block>p:not(.overline){color:var(--muted);font-size:14px}
+.history-gallery{gap:12px}
+.history-gallery figure,.gallery figure{border-radius:12px;box-shadow:0 10px 28px rgba(13,49,35,.08)}
+.history-gallery figure{height:clamp(160px,20vw,230px)}
+.history-gallery figcaption,.gallery figcaption{background:rgba(7,60,43,.88);padding:11px 13px;border-top-right-radius:9px;font-size:8px;letter-spacing:.15em}
+.lineup{background:radial-gradient(ellipse at 85% 0%,rgba(184,220,145,.11),transparent 35%),linear-gradient(145deg,#073c2b,#0a4d37);color:#fff}
+.lineup .section-label{color:#d4e1d6}
+.lineup h2{color:#fff}
+.lineup h2 em{color:#c5e59e}
+.lineup-heading{gap:45px}
+.lineup-intro{color:#d3e0d7;font-size:14px;line-height:1.8}
+.artist-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:42px;border:0;background:transparent}
+.artist{min-height:116px;padding:19px 20px;border:1px solid rgba(237,246,235,.15);border-radius:12px;background:rgba(255,255,255,.045);transition:transform .22s ease,background .22s ease,border-color .22s ease}
+.artist:hover{transform:translateY(-4px);background:rgba(255,255,255,.09);border-color:rgba(197,229,158,.5)}
+.artist span{color:#c5e59e;font-size:9px}
+.artist b{font-size:clamp(15px,1.5vw,20px);letter-spacing:-.025em}
+.hosts{gap:clamp(28px,6vw,78px);margin-top:35px;padding-top:24px;border-color:rgba(255,255,255,.16)}
+.hosts small{color:#c5e59e;font-size:9px}
+.hosts strong{font-size:13px;letter-spacing:.035em}
+.lineup-note{color:#d5e2d8;font-size:12px}
+.founder{background:#eff2e9}
+.founder-grid{max-width:1080px}
+.founder-portrait{padding:8px;border-radius:14px;background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.founder-portrait img{border-radius:8px}
+.founder-copy h2{color:var(--pine)}
+.founder-copy h2 em{color:var(--copper)}
+.founder-copy>p:not(.overline){font-size:15px;color:var(--muted)}
+.founder-role{border-color:#cfd9cb;color:var(--forest);font-size:9px}
+.gallery{gap:14px;grid-template-rows:clamp(210px,24vw,285px) clamp(210px,24vw,285px)}
+.gallery figure{background:#e6ece2}
+.venue-head{margin-bottom:42px}
+.map-panel{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 12px 34px rgba(13,49,35,.06)}
+.map-copy h3{color:var(--pine)}
+.map-link{font-size:10px;letter-spacing:.11em;text-decoration:underline;text-underline-offset:5px}
+.tickets{padding-top:10px}
+.ticket-panel{overflow:hidden;border-radius:16px;background:linear-gradient(135deg,#073c2b,#0b6041);box-shadow:var(--shadow)}
+.ticket-copy{padding:clamp(32px,5vw,64px)}
+.ticket-copy .section-label{color:#d5e2d8}
+.ticket-copy h2 em{color:#c5e59e}
+.price strong{color:#d4eca9}
+.ticket-art{background:#edf2e8}
+.ticket-art img{border-radius:8px}
+.ticket-help{border-radius:12px;background:#edf2e8;padding:22px 24px}
+.ticket-help .ticket-status{border-radius:999px;border-color:#c0d2b9;background:#fff;padding:12px 16px;color:var(--forest);transition:background .2s ease,color .2s ease}
+.ticket-help .ticket-status:hover{background:var(--forest);color:white}
+.ticket-disclaimer{max-width:800px;color:#738178}
+.updates{background:#f0f3eb}
+.updates-heading h2,.faq-heading h2{color:var(--pine)}
+.updates-heading h2 em,.faq-heading h2 em{color:var(--copper)}
+.update-cards{gap:14px}
+.update-card{min-height:235px;border:1px solid var(--line);border-radius:13px;box-shadow:0 9px 25px rgba(13,49,35,.045);transition:transform .2s ease,box-shadow .2s ease}
+.update-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(13,49,35,.09)}
+.update-number{color:var(--copper);font-size:9px}
+.update-card strong{color:var(--pine);font-size:20px}
+.update-card p{color:var(--muted);font-size:13px;line-height:1.7}
+.update-card a,.update-static{color:var(--forest);font-size:9px;letter-spacing:.12em}
+.announcement-note{gap:16px;margin-top:15px;padding:20px 22px;border-radius:13px;background:var(--pine)}
+.announcement-note>a{font-size:9px}
+.share-event{border:1px solid #c4d9aa;border-radius:999px;color:#e7f1de;padding:11px 14px;font-size:9px;letter-spacing:.09em;transition:background .2s ease}
+.share-event:hover{background:#c5e59e;color:var(--pine)}
+.faq{background:#fff}
+.faq-list{max-width:920px}
+.faq-list details{border-color:#e7ebe4}
+.faq-list summary{font-size:15px;color:var(--pine)}
+.faq-list details p{font-size:14px;color:var(--muted)}
+.contact{background:#f5f6f0}
+.contact-heading{gap:2.5rem;margin:1rem 0 2.6rem}
+.contact-heading h2{color:var(--pine);font:700 clamp(46px,6vw,76px)/.98 "Playfair Display",serif}
+.contact-grid{gap:13px}
+.contact-card{min-height:205px;padding:22px;border:1px solid var(--line);border-radius:13px;box-shadow:0 8px 25px rgba(13,49,35,.04);transition:transform .22s ease,box-shadow .22s ease}
+.contact-card:hover{transform:translateY(-4px);box-shadow:0 15px 34px rgba(13,49,35,.1)}
+.contact-card small{color:var(--copper);font-size:9px}
+.contact-card strong{font-size:14px}
+.contact-whatsapp{background:linear-gradient(145deg,#0a6041,#073c2b);color:white}
+.contact-whatsapp small,.contact-whatsapp>span:last-child{color:#dcebdc}
+.floating-whatsapp{right:24px;bottom:24px;padding:13px 18px;background:#10885a;box-shadow:0 11px 30px rgba(7,60,43,.24);font-size:12px;font-weight:800;transition:transform .2s ease,background .2s ease}
+.floating-whatsapp:hover{background:#075b3b;transform:translateY(-3px)}
+.footer{padding:52px clamp(22px,9vw,140px) 24px;background:linear-gradient(145deg,#062f23,#084834)}
+.footer>img{border-radius:8px}
+.footer-main h2{font-size:clamp(25px,4vw,42px);letter-spacing:.015em}
+.footer-bottom{font-size:8px;letter-spacing:.1em}
+.footer-bottom a:hover,.developer-credit a:hover{color:#fff}
+.image-lightbox{border-radius:14px}
+:focus-visible{outline:3px solid #d09461;outline-offset:4px}
+@media(max-width:1000px){.countdown-panel{flex-wrap:wrap;justify-content:center;text-align:center}.countdown-heading{width:100%}.artist-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.contact-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){html{scroll-padding-top:78px}.site-header{height:72px}.brand img{width:116px;height:54px}.nav{top:72px;background:rgba(255,255,252,.98);border-top:1px solid var(--line);padding:15px 22px 22px;gap:0}.nav a{padding:12px 5px}.nav .nav-cta{margin-top:8px;text-align:center}.opening{padding:25px 14px 56px}.poster-kicker{margin-bottom:13px;font-size:8px;letter-spacing:.15em}.official-poster-frame{width:min(100%,560px);border-width:5px;border-radius:13px}.official-poster-frame img{max-height:none}.poster-open{right:10px;bottom:10px;padding:9px 12px;font-size:8px}.countdown-panel{width:min(100%,560px);margin-top:12px;padding:22px 16px;border-radius:13px;gap:16px}.countdown-heading{min-width:0}.countdown-heading>p:last-child{font-size:8px}.countdown{width:100%;gap:clamp(8px,4vw,20px)}.countdown div{min-width:44px}.countdown strong{font-size:clamp(25px,8vw,34px)}.countdown-cta{margin:0 auto;font-size:8px}.section{padding:70px 22px}.section-label{margin-bottom:32px}.intro-grid,.lineup-heading,.venue-head,.contact-heading{grid-template-columns:1fr;gap:20px}.feature-photo{height:280px;margin-top:35px}.history-gallery-block{margin-top:3.4rem}.artist-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:32px}.artist{min-height:94px;padding:15px;border-radius:10px}.artist b{font-size:16px}.hosts{gap:22px;flex-wrap:wrap}.hosts strong{font-size:12px}.founder-grid{grid-template-columns:1fr;gap:30px}.founder-portrait{max-width:320px}.founder-copy{text-align:center}.founder-copy>p:not(.overline){margin:1.2rem auto}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:210px 160px;gap:9px}.gallery figure:first-child{grid-column:span 2;grid-row:auto}.tickets{padding-top:4px}.ticket-panel{grid-template-columns:1fr;border-radius:13px}.ticket-copy{padding:34px 24px}.ticket-art{min-height:300px;padding:18px}.ticket-art img{height:270px}.ticket-help{align-items:flex-start;flex-direction:column;padding:19px}.ticket-help .ticket-status{white-space:normal}.updates-heading{grid-template-columns:1fr;gap:10px}.update-cards{grid-template-columns:1fr}.update-card{min-height:180px;padding:22px}.announcement-note{align-items:flex-start;flex-wrap:wrap}.announcement-note>div{min-width:calc(100% - 35px)}.announcement-note>a,.share-event{margin-left:27px;white-space:normal}.contact-heading{margin:0 0 1.5rem}.contact-grid{grid-template-columns:1fr}.contact-card{min-height:165px}.footer-bottom{flex-direction:column;align-items:center}.footer-main{padding:26px 0 34px}.floating-whatsapp{right:14px;bottom:14px;padding:11px 14px}}
+@media(max-width:390px){.countdown-panel{padding:19px 10px}.countdown{gap:5px}.countdown div{min-width:41px}.countdown span{font-size:7px}.countdown-cta{padding:10px 12px}.poster-open{font-size:7px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
